@@ -1,3 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Гид по Ижевску</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_map">Карта</string>
+    <string name="nav_about">О приложении</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_museums">Музеи</string>
+    <string name="category_shopping">Торговые центры</string>
+
+    <string name="coffee_1_name">Кофе Хауз</string>
+    <string name="coffee_1_desc">Уютная кофейня в центре города с широким выбором кофейных напитков и десертов. Отличное место для работы или встреч с друзьями.</string>
+    <string name="coffee_1_address">ул. Пушкинская, 223</string>
+
+    <string name="coffee_2_name">Шоколадница</string>
+    <string name="coffee_2_desc">Популярная сеть кофеен с разнообразным меню завтраков, обедов и вкусной выпечкой собственного производства.</string>
+    <string name="coffee_2_address">ул. Советская, 12</string>
+
+    <string name="coffee_3_name">Кофемания</string>
+    <string name="coffee_3_desc">Современная кофейня третьей волны с авторскими напитками и зернами собственной обжарки. Проводят мастер-классы по латте-арту.</string>
+    <string name="coffee_3_address">ул. Карла Маркса, 246</string>
+
+    <string name="coffee_4_name">Traveler\'s Coffee</string>
+    <string name="coffee_4_desc">Сетевая кофейня с качественным кофе и приятной атмосферой. Большой выбор сэндвичей и салатов для быстрого перекуса.</string>
+    <string name="coffee_4_address">ул. Удмуртская, 304</string>
+
+    <string name="coffee_5_name">Surf Coffee</string>
+    <string name="coffee_5_desc">Стильная кофейня с минималистичным дизайном и отличным эспрессо. Популярное место среди молодежи и фрилансеров.</string>
+    <string name="coffee_5_address">ул. Ленина, 15</string>
+
+    <string name="restaurant_1_name">Позимь</string>
+    <string name="restaurant_1_desc">Ресторан удмуртской кухни с национальными блюдами: перепечи, табани, пельмени. Аутентичный интерьер и живая музыка по выходным.</string>
+    <string name="restaurant_1_address">ул. Максима Горького, 68</string>
+
+    <string name="restaurant_2_name">Италия</string>
+    <string name="restaurant_2_desc">Итальянский ресторан с настоящей пиццей из дровяной печи и домашней пастой. Большая винная карта итальянских вин.</string>
+    <string name="restaurant_2_address">ул. Пушкинская, 165</string>
+
+    <string name="restaurant_3_name">Колизей</string>
+    <string name="restaurant_3_desc">Ресторан европейской кухни с панорамным видом на город. Идеальное место для романтического ужина или деловой встречи.</string>
+    <string name="restaurant_3_address">ул. Советская, 1</string>
+
+    <string name="restaurant_4_name">Восточный квартал</string>
+    <string name="restaurant_4_desc">Ресторан восточной кухни с блюдами узбекской, грузинской и армянской кухни. Большие порции и гостеприимная атмосфера.</string>
+    <string name="restaurant_4_address">ул. Коммунаров, 220</string>
+
+    <string name="restaurant_5_name">Хинкальная</string>
+    <string name="restaurant_5_desc">Грузинский ресторан с настоящими хинкали, хачапури и шашлыком. Домашнее вино и душевная обстановка.</string>
+    <string name="restaurant_5_address">ул. Кирова, 112</string>
+
+    <string name="park_1_name">Парк Кирова</string>
+    <string name="park_1_desc">Центральный парк культуры и отдыха с аттракционами, прокатом велосипедов и лодочной станцией. Зимой работает каток.</string>
+    <string name="park_1_address">ул. Кирова, 8</string>
+
+    <string name="park_2_name">Парк Космонавтов</string>
+    <string name="park_2_desc">Тихий зеленый парк с памятниками космонавтам и прогулочными дорожками. Отличное место для утренних пробежек.</string>
+    <string name="park_2_address">ул. Космонавтов, 1</string>
+
+    <string name="park_3_name">Березовая роща</string>
+    <string name="park_3_desc">Лесопарковая зона на окраине города с пешеходными и велосипедными маршрутами. Идеально для пикников и отдыха на природе.</string>
+    <string name="park_3_address">Як-Бодьинский тракт</string>
+
+    <string name="park_4_name">Набережная Ижевского пруда</string>
+    <string name="park_4_desc">Благоустроенная набережная с видом на пруд и монумент Дружбы народов. Популярное место для прогулок и фотосессий.</string>
+    <string name="park_4_address">ул. Милиционная, 4</string>
+
+    <string name="park_5_name">Сквер Оружейников</string>
+    <string name="park_5_desc">Небольшой уютный сквер в центре города с памятником оружейникам. Рядом расположен музей Калашникова.</string>
+    <string name="park_5_address">ул. Бородина, 19</string>
+
+    <string name="museum_1_name">Музей Калашникова</string>
+    <string name="museum_1_desc">Музейно-выставочный комплекс, посвященный знаменитому конструктору М.Т. Калашникову. Интерактивные экспозиции и тир.</string>
+    <string name="museum_1_address">ул. Бородина, 19</string>
+
+    <string name="museum_2_name">Национальный музей УР</string>
+    <string name="museum_2_desc">Крупнейший музей республики с коллекциями по истории, археологии и этнографии удмуртского края.</string>
+    <string name="museum_2_address">ул. Коммунаров, 287</string>
+
+    <string name="museum_3_name">Музей изобразительных искусств</string>
+    <string name="museum_3_desc">Художественный музей с коллекцией русского и зарубежного искусства. Регулярно проводятся временные выставки.</string>
+    <string name="museum_3_address">ул. Кирова, 128</string>
+
+    <string name="museum_4_name">Музей Ижмаша</string>
+    <string name="museum_4_desc">Музей истории Ижевского оружейного завода с образцами оружия разных эпох. Экскурсии по предварительной записи.</string>
+    <string name="museum_4_address">ул. Дерябина, 3</string>
+
+    <string name="museum_5_name">Дом-музей Г.Д. Красильникова</string>
+    <string name="museum_5_desc">Мемориальный музей удмуртского писателя с сохраненной обстановкой и личными вещами. Литературные вечера.</string>
+    <string name="museum_5_address">ул. Коммунаров, 163</string>
+
+    <string name="shopping_1_name">ТРК Столица</string>
+    <string name="shopping_1_desc">Крупнейший торгово-развлекательный комплекс города с магазинами, кинотеатром и фудкортом. Более 200 магазинов.</string>
+    <string name="shopping_1_address">ул. Автозаводская, 2А</string>
+
+    <string name="shopping_2_name">ТЦ Талисман</string>
+    <string name="shopping_2_desc">Современный торговый центр в центре города с популярными брендами одежды и электроники. Удобная парковка.</string>
+    <string name="shopping_2_address">ул. Удмуртская, 304</string>
+
+    <string name="shopping_3_name">ТЦ Петровский</string>
+    <string name="shopping_3_desc">Торговый центр с акцентом на товары для дома и ремонта. Большой выбор мебели и стройматериалов.</string>
+    <string name="shopping_3_address">ул. Петрова, 29</string>
+
+    <string name="shopping_4_name">ТРЦ Италмас</string>
+    <string name="shopping_4_desc">Семейный торгово-развлекательный центр с детскими площадками, боулингом и разнообразными магазинами.</string>
+    <string name="shopping_4_address">ул. Автозаводская, 2</string>
+
+    <string name="shopping_5_name">ТЦ Флагман</string>
+    <string name="shopping_5_desc">Компактный торговый центр с продуктовым гипермаркетом и магазинами товаров первой необходимости.</string>
+    <string name="shopping_5_address">ул. Ленина, 138</string>
+
+    <string name="address_label">Адрес</string>
+    <string name="rating_label">Рейтинг</string>
+    <string name="top_places">Лучшие места</string>
+    <string name="all_categories">Все категории</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_description">Гид по Ижевску — ваш помощник в исследовании столицы Удмуртии. Найдите лучшие кофейни, рестораны, парки, музеи и торговые центры города.</string>
+    <string name="about_version">Версия 1.0</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Темная</string>
+    <string name="theme_system">Системная</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_english">English</string>
 </resources>
